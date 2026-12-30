@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <title>তহবিল</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#faf1dd" />
+    <meta name="apple-mobile-web-app-title" content="তহবিল" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <link rel="icon" href="/tohobil/app/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/tohobil/app/apple-touch-icon.png" />
+    <script>
+      // Before the first paint, so a dark screen doesn't flash white.
+      try {
+        var s = JSON.parse(localStorage.getItem('tohobil.settings') || '{}');
+        var dark = s.theme === 'dark' || (s.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        if (s.lang) document.documentElement.lang = s.lang;
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/tohobil/app/assets/index-9g0wmjYh.js"></script>
+    <link rel="stylesheet" crossorigin href="/tohobil/app/assets/index-sL8HwRmx.css">
+  <link rel="manifest" href="/tohobil/app/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+    <noscript>তহবিল চালাতে JavaScript চালু থাকতে হবে। / Tohobil needs JavaScript.</noscript>
+  </body>
+</html>
